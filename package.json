@@ -1,0 +1,25 @@
+{
+  "name": "patiochess-chess-engine",
+  "private": true,
+  "version": "12.0.0",
+  "type": "module",
+  "main": "patiochess-cli.js",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "start": "node server.ts",
+    "build:cpp": "make -C src",
+    "uci": "node patiochess-cli.js",
+    "uci:toolkit": "node uci-toolkit.js",
+    "test": "tsx --test tests/*.test.ts",
+    "build": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
